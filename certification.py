@@ -139,6 +139,19 @@ class Document(Workflow, ModelSQL, ModelView):
         ])
         cls.expire(records)
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.party:
+            parts.append(self.party.rec_name)
+        if self.state:
+            field = type(self).state
+            parts.append(field.translated().__get__(self, type(self)))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('party.rec_name', *clause[1:])]
+
 
 class DocumentType(ModelSQL, ModelView):
     "Certification Document Type"
@@ -166,6 +179,22 @@ class DocumentTypePartyType(ModelSQL, ModelView):
     required = fields.Boolean('Required')
     expiration_date = fields.Boolean('Expiration Date')
     party_type = fields.Many2One('certification.party.type', 'Party Type')
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.document_type:
+            parts.append(self.document_type.rec_name)
+        if self.party_type:
+            parts.append(self.party_type.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('document_type.rec_name', *clause[1:]),
+            ('party_type.rec_name', *clause[1:]),
+            ]
 
 
 class PartyType(ModelSQL, ModelView):
