@@ -98,11 +98,6 @@ msgid "Name"
 msgstr "Nom"
 
 msgctxt ""
-"field:certification.type-certification.selection.choice,document_type:"
-msgid "Document Type"
-msgstr "Tipus de document"
-
-msgctxt ""
 "field:certification.type-certification.selection.choice,selection_choice:"
 msgid "Selection Choice"
 msgstr "Opció de selecció"
@@ -230,3 +225,36 @@ msgstr "Comprovar data de caducitat"
 msgctxt "view:party.party:"
 msgid "Documentation"
 msgstr "Documentació"
+
+msgctxt ""
+"field:certification.type-certification.selection.choice,document_type:"
+msgid "Document Type"
+msgstr "Tipus de document"
+
+msgctxt "model:certification.document,string:"
+msgid "Certification Document"
+msgstr "Document de certificació"
+
+msgctxt "model:certification.document.type,string:"
+msgid "Certification Document Type"
+msgstr "Tipus de document"
+
+msgctxt "model:certification.document.type-certification.party.type,string:"
+msgid "Certification Document Type - Certification Party Type"
+msgstr "Tipus de document - Tipus de tercer"
+
+msgctxt "model:certification.party.type,string:"
+msgid "Certification Party Type"
+msgstr "Tipus de tercer"
+
+msgctxt "model:certification.party.type-party.party,string:"
+msgid "Certification Party Type - Party"
+msgstr "Tipus de tercer - Tercer"
+
+msgctxt "model:certification.selection.choice,string:"
+msgid "Certification Selection Choice"
+msgstr "Opció de selecció"
+
+msgctxt "model:certification.type-certification.selection.choice,string:"
+msgid "Certification Type - Certification Selection Choice"
+msgstr "Tipus de document - Opcions de selecció"
