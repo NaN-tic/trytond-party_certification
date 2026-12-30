@@ -98,11 +98,6 @@ msgid "Name"
 msgstr "Nombre"
 
 msgctxt ""
-"field:certification.type-certification.selection.choice,document_type:"
-msgid "Document Type"
-msgstr "Tipo de documento"
-
-msgctxt ""
 "field:certification.type-certification.selection.choice,selection_choice:"
 msgid "Selection Choice"
 msgstr "Opciones de selección"
@@ -161,7 +156,7 @@ msgstr "Tipo de tercero"
 
 msgctxt "model:ir.message,text:expired_document"
 msgid "Document \"%(document)s\" is expired"
-msgstr "El Documento \"&(document)s\" está caducado"
+msgstr "El documento \"%(document)s\" está caducado"
 
 msgctxt "model:ir.model.button,string:certification_document_approve_button"
 msgid "Approve"
@@ -230,3 +225,36 @@ msgstr "Comprovar fecha de caducidad"
 msgctxt "view:party.party:"
 msgid "Documentation"
 msgstr "Documentación"
+
+msgctxt ""
+"field:certification.type-certification.selection.choice,document_type:"
+msgid "Document Type"
+msgstr "Tipo de documento"
+
+msgctxt "model:certification.document,string:"
+msgid "Certification Document"
+msgstr "Documento de certificación"
+
+msgctxt "model:certification.document.type,string:"
+msgid "Certification Document Type"
+msgstr "Tipo de documento"
+
+msgctxt "model:certification.document.type-certification.party.type,string:"
+msgid "Certification Document Type - Certification Party Type"
+msgstr "Tipo de documento - Tipo de tercero"
+
+msgctxt "model:certification.party.type,string:"
+msgid "Certification Party Type"
+msgstr "Tipo de tercero"
+
+msgctxt "model:certification.party.type-party.party,string:"
+msgid "Certification Party Type - Party"
+msgstr "Tipo de tercero - Tercero"
+
+msgctxt "model:certification.selection.choice,string:"
+msgid "Certification Selection Choice"
+msgstr "Opción de selección"
+
+msgctxt "model:certification.type-certification.selection.choice,string:"
+msgid "Certification Type - Certification Selection Choice"
+msgstr "Tipo de documento - Opciones de selección"
